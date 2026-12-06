@@ -1,0 +1,4 @@
+question,answerable,expected_doc,expected_answer_contains
+exam form ki last date kya hai?,1,exam_notice.pdf,15
+hostel ki fees kitni hai?,1,fee_structure.pdf,
+canteen mein pizza milta hai kya?,0,,

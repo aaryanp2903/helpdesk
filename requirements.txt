@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+anthropic
+groq
+edge-tts
+pypdf
+numpy
+rank-bm25
+sentence-transformers
